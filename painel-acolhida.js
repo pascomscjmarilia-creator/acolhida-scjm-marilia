@@ -19,7 +19,7 @@ const CONFIG = {
   WEBHOOK_AGENTES_FOTO: 'https://paroquia-scjm-n8n-paroquia.ndjgby.easypanel.host/webhook/acolhida-foto',
 
   // E-mails autorizados (checagem de UX — a segurança de verdade é a permissão de compartilhamento da planilha no Google)
-  ALLOWED_EMAILS: ['pascomscjmarilia@gmail.com'],
+  ALLOWED_EMAILS: ['acolhidascjmarilia@gmail.com', 'pascomscjmarilia@gmail.com'],
 };
 // ============================================================
 
